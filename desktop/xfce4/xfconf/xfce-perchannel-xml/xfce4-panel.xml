@@ -28,7 +28,7 @@
   <property name="plugins" type="empty">
     <property name="plugin-1" type="string" value="whiskermenu">
       <property name="button-title" type="string" value="RevoltOS"/>
-      <property name="button-icon" type="string" value="/usr/share/revoltos/branding/revoltos-logo.svg"/>
+      <property name="button-icon" type="string" value="/usr/share/revoltos/branding/logo/variants/revoltos-symbol-r.svg"/>
       <property name="show-button-title" type="bool" value="true"/>
     </property>
     <property name="plugin-2" type="string" value="separator">

@@ -1,0 +1,30 @@
+[package]
+name = "revoltctl"
+description = "Unified core system inspection, profile evaluation, and configuration CLI for RevoltOS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "revoltctl"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+revolt-config.workspace = true
+revolt-core.workspace = true
+revolt-logging.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

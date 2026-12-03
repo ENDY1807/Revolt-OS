@@ -81,11 +81,14 @@ cp "$ROOT_DIR/desktop/notifications/mako.conf" config/includes.chroot/etc/skel/.
 
 # Sync Branding & Wallpaper
 cp -r "$ROOT_DIR/branding/." config/includes.chroot/usr/share/revoltos/branding/
+cp "$ROOT_DIR/branding/wallpapers/revoltos-wallpaper.svg" config/includes.chroot/usr/share/revoltos/branding/revoltos-wallpaper.svg 2>/dev/null || true
+cp "$ROOT_DIR/branding/logo/revoltos-logo.svg" config/includes.chroot/usr/share/revoltos/branding/revoltos-logo.svg 2>/dev/null || true
 cp "$ROOT_DIR/desktop/shell/starship.toml" config/includes.chroot/etc/skel/.config/starship.toml 2>/dev/null || true
 
 # Sync Revolt Island, Revolt AI, Developer Suite, and System Applications
 cp -r "$ROOT_DIR/revolt-island/." config/includes.chroot/usr/share/revoltos/revolt-island/
 cp -r "$ROOT_DIR/revolt-ai/." config/includes.chroot/usr/share/revoltos/revolt-ai/
+cp -r "$ROOT_DIR/applications/dev-environment/." config/includes.chroot/usr/share/revoltos/revolt-dev-environment/
 cp -r "$ROOT_DIR/applications/." config/includes.chroot/usr/share/revoltos/applications/
 
 # Ensure all scripts in /usr/local/bin and hooks are executable

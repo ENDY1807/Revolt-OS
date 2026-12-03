@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Revolt AI Daemon
-Exec=python3 -m revolt_ai.backend.server --daemon
+Exec=python3 /usr/share/revoltos/revolt-ai/backend/server.py
 Hidden=false
 NoDisplay=true
 X-GNOME-Autostart-enabled=true
